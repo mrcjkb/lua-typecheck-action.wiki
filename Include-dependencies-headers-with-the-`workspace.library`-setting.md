@@ -1,4 +1,4 @@
-Example for `folke/neodev.nvim`:
+Example for `folke/neodev.nvim` and `busted`:
 
 - Create a dedicated `.luarc.json` file for the action in `.github/workflows/.luarc.json`.
 
@@ -13,6 +13,7 @@ Example for `folke/neodev.nvim`:
   ],
   "workspace.library": [
     "/github/workspace/deps/neodev.nvim/types/stable"
+    "${3rd}/busted/library"
   ],
   "diagnostics.libraryFiles": "Disable",
   "workspace.checkThirdParty": "Disable"
