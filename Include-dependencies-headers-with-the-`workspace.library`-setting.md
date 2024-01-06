@@ -11,12 +11,12 @@ Example for `folke/neodev.nvim` and `busted`:
     "lua/?.lua",
     "lua/?/init.lua"
   ],
-  "workspace.library": [
+  "Lua.workspace.library": [
     "/github/workspace/deps/neodev.nvim/types/stable"
     "${3rd}/busted/library"
   ],
-  "diagnostics.libraryFiles": "Disable",
-  "workspace.checkThirdParty": "Disable"
+  "Lua.diagnostics.libraryFiles": "Disable",
+  "Lua.workspace.checkThirdParty": "Disable"
 }
 ```
 
